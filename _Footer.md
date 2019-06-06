@@ -1,3 +1,3 @@
 
 ***
-![](https://www.qa.com/-/media/qa/logos/microsoft%20office/access.png?la=en&hash=F5F19C70F48017C60D613E73B02A4C7EB7CA5EF2)
+![](https://c.s-microsoft.com/en-us/CMSImages/lrn-exam-access-logo.png?version=b144206e-48ab-9210-da91-20ab322ba2db)
