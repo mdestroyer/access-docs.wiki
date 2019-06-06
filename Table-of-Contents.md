@@ -3,8 +3,8 @@
 This documentation covers the latest version of Microsoft Access (2019). For older versions, visit [the official Microsoft Access page](https://www.microsoft.com/bg-bg/p/access/cfq7ttc0k7q8?=&OCID=AID737190_SEM_ihtbDyma&MarinID=sihtbDyma%7c336184450979%7cmicrosoft+access%7ce%7cc%7c%7c61690057620%7ckwd-12524450&lnkd=Google_O365SMB_Mixed&gclid=CjwKCAjw8-LnBRAyEiwA6eUMGppF7IYpQZTjZJdSEXCvdghVPIsBYFblCA9spTF2ZsxhDyv921fB_BoCO-EQAvD_BwE&activetab=pivot%3aoverviewtab).
 
 ## Getting Started
+* Obtaining the Software
 * Installation
-* Configuration
 * Login & Office 365 Integration
 
 ## Application Interface
